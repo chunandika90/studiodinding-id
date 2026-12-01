@@ -9,7 +9,7 @@ Portfolio website and content management system for Studio Dinding, an architect
 - **What it is:** Portfolio website and custom CMS for an architecture and interior studio, live at studiodinding.id.
 - **Stack:** PHP 8 with PDO (no framework), MySQL/MariaDB, React 18 (UMD) component pages, Apache .htaccess, cPanel hosting.
 - **My role:** Built alone: site, CMS, content migration and deployment.
-- **How it was built:** Both commits made before the 1 Dec 2026 README update were made with Claude Code (Anthropic's AI coding agent). I set the requirements, then reviewed, tested and shipped each change.
+- **How it was built:** with Claude Code (Anthropic's AI coding agent): I set the requirements, then reviewed, tested and shipped each change. The repo started as one backup commit of the live site; on 1 Dec 2026 its history was squashed to remove backups that held client credentials, so the public history is short.
 - **Period:** Jul – Nov 2026.
 
 ## What problem it solves
@@ -309,6 +309,5 @@ The pages need internet access: React and the fonts load from unpkg and Google F
 | `website/` | Public site document root: pages, `api/public/`, images, `.htaccess`. `website/deploy/` is the earlier static build with one HTML file per project. |
 | `cms/` | Admin panel document root: `index.html` and `api/admin/`. |
 | `shared/` | Config bootstrap, auth, upload, import helpers and `db/` (schema + migrations). |
-| `others doc/` | Archive of earlier versions and handover material: `DEPLOY.md` (deploy guide for this site and CMS), `SEO-GUIDE.md`, earlier static builds, a Laravel version of the site (`be-studiodinding.id/`), and presentations. Nothing in it is used by the running site. Zip backups and an unrelated legacy app were removed on 1 Dec 2026. |
+| `others doc/` | Handover notes: `DEPLOY.md` (deploy guide for this site and CMS), `SEO-GUIDE.md` and a blog test plan. Old site copies, zip backups and unrelated files were removed on 1 Dec 2026; nothing in this folder is used by the running site. |
 
-`others doc/` holds about 630 of the repo's 900 files.
